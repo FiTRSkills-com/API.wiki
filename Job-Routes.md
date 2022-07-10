@@ -202,7 +202,7 @@ jobRoutes.post("/", async (req: Request, res: Response): Promise<any> => {
 });
 ```
 
-This route equates to `/api/v1/job/` and serves to create a new job in the database. It requires quite a few parameters to be passed in via the request body: title, description, company, type, location, isRemote, willSponsor, salary, skills, benefits. There is also an optional parameter of length that would be passed in of the job type is an internship on contract. To understand the parameters more you can see [Types]() and the [Job Schema](https://github.com/FiTRSkills-com/API/blob/2a8f53ca0f5a6735212f94ea0e5fe78913bceea2/src/Models/Job.ts#L59). This route will verify that the job posting doesn't exist before attempting to create the new job posting and will return a success message provided no errors occured.
+This route equates to `/api/v1/job/` and serves to create a new job in the database. It requires quite a few parameters to be passed in via the request body: title, description, company, type, location, isRemote, willSponsor, salary, skills, benefits. There is also an optional parameter of length that would be passed in of the job type is an internship on contract. To understand the parameters more you can see the [Job Schema](https://github.com/FiTRSkills-com/API/blob/2a8f53ca0f5a6735212f94ea0e5fe78913bceea2/src/Models/Job.ts#L59). This route will verify that the job posting doesn't exist before attempting to create the new job posting and will return a success message provided no errors occured.
 
 ## PATCH /:id
 
