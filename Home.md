@@ -9,3 +9,4 @@ This documentation will hopefully help you understand all this code and testing 
 - [Routes](https://github.com/FiTRSkills-com/API/wiki/Routes)
 - [Models](https://github.com/FiTRSkills-com/API/wiki/Models)
 - [Tests](https://github.com/FiTRSkills-com/API/wiki/Tests)
+- [Types](https://github.com/FiTRSkills-com/API/wiki/Types)
