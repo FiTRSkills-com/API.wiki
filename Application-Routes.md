@@ -19,7 +19,7 @@ applicationRoutes.get("/", async (_: Request, res: Response): Promise<any> => {
 });
 ```
 
-This route equates to `/api/v1/application/` and serves to get all applications present in the database. It will auto populate details about the job (id, title, type, location) and the user (userID) in the response and will return them as an modified array of our [Application Schema](). Our 400 message _should_ never get hit as any failure with the `ApplicationModel.find()` function should throw an error that will return a 500 status code and the error, however we decided to put it there as a fail safe in case something odd occurs and an error isn't thrown. An example response would look like this (in this response the user has been accepted by the employer and has been given a list of potential interview times to select from):
+This route equates to `/api/v1/application/` and serves to get all applications present in the database. It will auto populate details about the job (id, title, type, location) and the user (userID) in the response and will return them as an modified array of our [Application Schema](https://github.com/FiTRSkills-com/API/blob/2a8f53ca0f5a6735212f94ea0e5fe78913bceea2/src/Models/Application.ts#L34). Our 400 message _should_ never get hit as any failure with the `ApplicationModel.find()` function should throw an error that will return a 500 status code and the error, however we decided to put it there as a fail safe in case something odd occurs and an error isn't thrown. An example response would look like this (in this response the user has been accepted by the employer and has been given a list of potential interview times to select from):
 
 ```json
 [
@@ -228,7 +228,7 @@ applicationRoutes.post(
 );
 ```
 
-This route equates to /api/v1/application/ and serves to create a new application (user applies for a job). It requires a jobID to be passed in via the request body and it will grab the user's id from the request again. From there, it will first check that the user has not previously applied to this job. Then, it will verify that the job posting is valid as well. If all succeeds, it will create a new application using the [ApplicationModel](https://github.com/FiTRSkills-com/API/wiki/Models#application-model) then save it to the database and return a success message to the user.
+This route equates to /api/v1/application/ and serves to create a new application (user applies for a job). It requires a jobID to be passed in via the request body and it will grab the user's id from the request again. From there, it will first check that the user has not previously applied to this job. Then, it will verify that the job posting is valid as well. If all succeeds, it will create a new application using the [ApplicationModel](https://github.com/FiTRSkills-com/API/blob/master/src/Models/Application.ts) then save it to the database and return a success message to the user.
 
 ## PATCH /:id
 
