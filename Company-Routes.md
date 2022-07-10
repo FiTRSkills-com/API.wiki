@@ -18,7 +18,7 @@ companyRoutes.get("/", async (_: Request, res: Response): Promise<any> => {
 });
 ```
 
-This route equates to `/api/v1/company/` and serves to get all companies present in the database. It will auto populate details about the jobs (id, title, type, location) associated to each company. The 200 response with the text of "No companies exist" should never be hit as any failure of the query should throw an error or it should return an empty array if none exist, however it is here as a fail safe in case something abnormal occurs and no error is thrown. Provided there are companies in the database, this function should return a modified array of our [Company Schema](). An example response would look like this (in this example the company has job postings associated to it):
+This route equates to `/api/v1/company/` and serves to get all companies present in the database. It will auto populate details about the jobs (id, title, type, location) associated to each company. The 200 response with the text of "No companies exist" should never be hit as any failure of the query should throw an error or it should return an empty array if none exist, however it is here as a fail safe in case something abnormal occurs and no error is thrown. Provided there are companies in the database, this function should return a modified array of our [Company Schema](https://github.com/FiTRSkills-com/API/blob/2a8f53ca0f5a6735212f94ea0e5fe78913bceea2/src/Models/Company.ts#L37). An example response would look like this (in this example the company has job postings associated to it):
 
 ```json
 [
