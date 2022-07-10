@@ -1,5 +1,3 @@
-# Utils Folder
-
 The utils folder currently contains 3 files. A file containing the logger, one for the database namepaces, and one for setting up the server.
 
 ## Log File
