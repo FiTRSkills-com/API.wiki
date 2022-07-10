@@ -17,7 +17,7 @@ userRoutes.get("/", async (req: Request, res: Response): Promise<any> => {
 });
 ```
 
-This route equates to `/api/v1/user/` and serves to get a user based on the id of the user making the current request. Provided no error occurs it should auto populate the user's skills and return a [User Model](). An example response would be:
+This route equates to `/api/v1/user/` and serves to get a user based on the id of the user making the current request. Provided no error occurs it should auto populate the user's skills and return a [User Schema](https://github.com/FiTRSkills-com/API/blob/2a8f53ca0f5a6735212f94ea0e5fe78913bceea2/src/Models/User.ts#L25). An example response would be:
 
 ```json
 {
