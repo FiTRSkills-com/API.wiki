@@ -1,4 +1,4 @@
-The skill routes are meant for getting and creating skills. These one's are fairly simple so the it doesn't seem necessary to write too much abut them.
+The skill routes are meant for getting and creating skills. These one's are fairly simple so the it doesn't seem necessary to write too much about them.
 
 ## GET /
 
