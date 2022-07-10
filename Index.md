@@ -42,7 +42,9 @@ import { ProductionDatabase } from "./utils/database";
 const port = process.env.PORT || 3005;
 const app = makeServer();
 
-app.listen(port, async () => {
+const server = createServer(app);
+
+server.listen(port, async () => {
   log.info(`Server listening on port ${port}`);
 
   await ProductionDatabase.connect();
@@ -51,7 +53,7 @@ app.listen(port, async () => {
 
 ## Understanding the code
 
-Going through the list of the rest of the imports we have `log`, `makeServer`, and `ProductionDatabase` from our [utils folder]().
+Going through the list of the rest of the imports we have `log`, `makeServer`, and `ProductionDatabase` from our [utils folder](https://github.com/FiTRSkills-com/API/wiki/Utils).
 
 1. `log`: The log import is a very simple logger created using pino to make our logging a little fancier by allowing us to use different log types (such as info, warning, error, etc.) if we want.
 2. `makeServer`: The makeServer import is a function that creates our express server and sets up all our routes, middleware, etc. and was separated to make it easier for isolating it during testing.
