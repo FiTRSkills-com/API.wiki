@@ -33,7 +33,7 @@ authRoutes.post("/login", async (req: Request, res: Response): Promise<any> => {
 });
 ```
 
-This route equates to `/api/v1/auth/login` and serves to log a user in and update their access token or create their profile in our database before returning the data associated to their access token. It utilizes 2 helper functions to achieve this functionality: [generateAccessToken](https://github.com/FiTRSkills-com/API/wiki/AuthRoutes#generateaccesstoken) and [updateAccessToken](https://github.com/FiTRSkills-com/API/wiki/AuthRoutes#updateaccesstoken). An example response for this route would be:
+This route equates to `/api/v1/auth/login` and serves to log a user in and update their access token or create their profile in our database before returning the data associated to their access token. It utilizes 2 helper functions to achieve this functionality: [generateAccessToken](https://github.com/FiTRSkills-com/API/wiki/Auth-Routes#generateaccesstoken) and [updateAccessToken](https://github.com/FiTRSkills-com/API/wiki/Auth-Routes#updateaccesstoken). An example response for this route would be:
 
 ```json
 {
