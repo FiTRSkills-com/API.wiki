@@ -18,7 +18,7 @@ jobRoutes.get("/", async (_: Request, res: Response): Promise<any> => {
 });
 ```
 
-This route equates to `/api/v1/job/` and serves to get all jobs present in the database. It will auto populate details about the skills needed (name of skill) and the company (all but jobs) that posted it. The 200 response with the text of "No jobs exist" should never be hit as any failure of the query should throw an error or it should return an empty array if none exist, however it is here as a fail safe in case something abnormal occurs and no error is thrown. Provided there are companies in the database, this function should return a modified array of our [Job Schema](https://github.com/FiTRSkills-com/API/wiki/Job-Routes). An example response would look like this:
+This route equates to `/api/v1/job/` and serves to get all jobs present in the database. It will auto populate details about the skills needed (name of skill) and the company (all but jobs) that posted it. The 200 response with the text of "No jobs exist" should never be hit as any failure of the query should throw an error or it should return an empty array if none exist, however it is here as a fail safe in case something abnormal occurs and no error is thrown. Provided there are jobs in the database, this function should return a modified array of our [Job Schema](https://github.com/FiTRSkills-com/API/wiki/Job-Routes). An example response would look like this:
 
 ```json
 [
