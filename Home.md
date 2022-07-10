@@ -4,8 +4,8 @@ This documentation will hopefully help you understand all this code and testing 
 
 ## API Breakdown
 
-- [Index]()
-- [Middleware]()
-- [Routes]()
-- [Models]()
-- [Tests]()
+- [Index](https://github.com/FiTRSkills-com/API/wiki/Index)
+- [Middleware](https://github.com/FiTRSkills-com/API/wiki/Middleware)
+- [Routes](https://github.com/FiTRSkills-com/API/wiki/Routes)
+- [Models](https://github.com/FiTRSkills-com/API/wiki/Models)
+- [Tests](https://github.com/FiTRSkills-com/API/wiki/Tests)
