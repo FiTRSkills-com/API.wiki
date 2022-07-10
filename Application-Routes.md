@@ -1,5 +1,3 @@
-# Application Routes
-
 The application routes are meant for getting, creating, and modifying job applications. We're going to break down each route so that all functionality is understood.
 
 ## GET /
