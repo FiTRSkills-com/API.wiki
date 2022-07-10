@@ -85,7 +85,7 @@ const generateAccessToken = (user: UserDocument): string => {
 };
 ```
 
-Simply takes in the UserDocument (see [Types](https://github.com/FiTRSkills-com/API/wiki/Types#UserDocument)) as a parameter and signs it using jsonwebtoken or jwt.
+Simply takes in the UserDocument (see [UserDocument](https://github.com/FiTRSkills-com/API/blob/master/src/Types/UserDocument.ts)) as a parameter and signs it using jsonwebtoken or jwt.
 
 ### UpdateAccessToken
 
