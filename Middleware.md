@@ -1,5 +1,3 @@
-# Middleware
-
 We currently have 2 of our own middleware functions. One for handling authorization and one for logging requests so its easy to navigate our server logs.
 
 ## Authorization Middleware
