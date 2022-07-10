@@ -1,5 +1,3 @@
-# Index Page
-
 The current `index.ts` page is setup for running on a secure sever with HTTPS functionality. Let's break down the code so every piece is understood and so we can make modifications to run the project locally if we'd like:
 
 ```typescript
